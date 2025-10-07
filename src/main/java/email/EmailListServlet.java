@@ -33,7 +33,7 @@ public class EmailListServlet extends HttpServlet {
             request.setAttribute("user", user);
 
             String to = email;
-            String from = "email_list@murach.com";  // ← Có thể đổi thành "trinhnguyen11012005@gmail.com" để khớp sender
+            String from = "trinhnguyen11012005@gmail.com";
             String subject = "Welcome to our email list";
             String body = "Dear " + firstName + ",\n\n"
                     + "Thanks for joining our email list. "
