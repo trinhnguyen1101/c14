@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff0000, #007bff, #ffd700);
+    background-attachment: fixed;
+    color: #fff;
+    text-align: center;
+    padding: 50px;
+}
+
+h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: #ffd700;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+form {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 25px;
+    border-radius: 20px;
+    width: 350px;
+    margin: 0 auto;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+label {
+    display: block;
+    margin: 15px 0;
+    font-size: 1.1em;
+    color: #ffd700;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    font-size: 1em;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ff0000;
+    box-shadow: 0 0 10px #ff0000;
+}
+
+button {
+    background: #ff0000;
+    color: #fff;
+    font-size: 1.1em;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #007bff;
+}
+
+p {
+    font-size: 1.1em;
+    margin-top: 20px;
+}
+
+p a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+p a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
