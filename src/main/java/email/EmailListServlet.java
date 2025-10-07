@@ -6,7 +6,7 @@ import java.io.IOException;
 
 import business.User;
 //import data.UserDB;
-import util.MailUtilGmail;  // ← Thay từ MailUtilLocal sang MailUtilGmail
+import util.MailUtilGmail;
 
 public class EmailListServlet extends HttpServlet {
 
@@ -40,8 +40,7 @@ public class EmailListServlet extends HttpServlet {
                     + "We'll make sure to send you announcements about new products "
                     + "and promotions.\n"
                     + "Have a great day and thanks again!\n\n"
-                    + "Kelly Slivkoff\n"
-                    + "Mike Murach & Associates";
+                    + "Nguyen\n";
 
             boolean isBodyHTML = false;
 
